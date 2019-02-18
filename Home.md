@@ -11,7 +11,7 @@ The package is designed to work for both Python 2 and Python 3. It provides feat
 
 ## Installation Manual
 
-To use the Python Multiwinner Package, first Python 2 or Python 3 needs to be installed.
+To use the Python Multiwinner Package, first Python 2 or Python 3 needs to be installed. Instructions from the official page should be followed. Next step is to install the Python Multiwinner Package. The simplest way to do it is to use the Python package manager's command:
 
 `pip install git+https://github.com/Koozco/pmp.git`
 
