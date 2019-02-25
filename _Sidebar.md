@@ -7,4 +7,5 @@
   - [Extending the Package](./How-To-Use#extending)
   - [Introspection](./How-To-Use#introspection)
   - [Functions for Data Generation](./How-To-Use#generating)
+- [File formats](https://github.com/Koozco/pmp/wiki/File-formats)
 - [Examples](https://github.com/Koozco/pmp/wiki/Examples)
