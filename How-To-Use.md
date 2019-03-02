@@ -14,7 +14,7 @@ Running a single experiment can be done in two different ways - one is to use th
 experiment.py script and the .input file, the other one is to write a script defining the
 experiment on your own.
 
-### User Defined Configuration
+#### User Defined Configuration
 
 There are a few steps required to configure and run an experiment.
 
@@ -25,7 +25,7 @@ Next step is to create an _Experiment_ object, passing the specified configurati
 To run an experiment, the `run()` method needs to be called. It is also possible to use the method’s
 parameters to control the experiment more.
 
-### Using _.input_ file and the _experiment.py_ script
+#### Using _.input_ file and the _experiment.py_ script
 
 The _experiment.py_ program runs a single experiment based on the election configuration provided in the input file. This file needs to be in the [_.input_ format](https://github.com/Koozco/pmp/wiki/File-formats#input).
 
@@ -50,11 +50,11 @@ where the _test.input_ is the file in the _.input_ format that specifies how the
 
 Using the library, it is possible to compute the results of a number of rules on a single election. It can be done similarly to running a single experiment (check the section _[Running a single experiment](#single-experiment)_). The user can choose between writing a script with experiment configuration on their own and using the _experiment.py_ script and creating an [_.input_](https://github.com/Koozco/pmp/wiki/File-formats#input) file.
 
-### User Defined Configuration
+#### User Defined Configuration
 
 To run the experiment multiple times using a user-defined configuration script, the `run()` method needs to be called with proper parameters, such as _n_ that allows the user to specify how many times the election should be computed. To change the rule and the committee size of a currently used election, the user should use the `set_election()` method.
 
-### Using _.input_ file and the _experiment.py_ script
+#### Using _.input_ file and the _experiment.py_ script
 
 To run a series of experiments using the _experiment.py_ script, lines setting the rules and the committee size should be added. It is done by repeating the line describing these parameters. For each time the user wants to repeat computation, they need to add these lines.
 
